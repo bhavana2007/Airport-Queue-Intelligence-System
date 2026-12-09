@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+# Generated outputs and datasets
+datasets/**
+!datasets/README.md
+!datasets/.gitkeep
+ai-engine/outputs/
+*.pt
+*.onnx
+# Frontend
+node_modules/
+dist/
+# Tools
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
